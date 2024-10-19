@@ -122,6 +122,8 @@ classDiagram
     PointOrder "0..1" -- "*" PointOrder : parent_order
     ContributorWallet "1" -- "*" ContributorWalletTransaction
     ContributorPointAccount "1" -- "*" ContributorPointTransaction
+    OrganisationPointGrant "1" -- "1" OrganisationPointGrantRequest : grant_request
+    ProductPointRequest "1" -- "0..1" PointTransaction : resulting_transaction
 
     %% Relationships with models outside commerce
     Organisation "0..1" -- "*" Cart
