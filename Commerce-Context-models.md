@@ -26,16 +26,16 @@ classDiagram
     class PlatformFeeConfiguration
 
     %% External models (simplified and styled differently)
-    class Person:::externalModel {
+    class Person {
         +full_name: CharField
     }
-    class Bounty:::externalModel {
+    class Bounty {
         +title: CharField
     }
-    class BountyBid:::externalModel {
+    class BountyBid {
         +amount: DecimalField
     }
-    class Product:::externalModel {
+    class Product {
         +name: CharField
     }
 
@@ -71,5 +71,9 @@ classDiagram
     ProductPointRequest "*" -- "1" Person : requested_by
 
     %% Styling
-    classDef externalModel fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef externalModel fill:#f9f,stroke:#333,stroke-width:2px
+    class Person externalModel
+    class Bounty externalModel
+    class BountyBid externalModel
+    class Product externalModel
 ```
