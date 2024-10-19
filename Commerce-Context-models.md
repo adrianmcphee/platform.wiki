@@ -1,88 +1,42 @@
 ```mermaid
 classDiagram
+    %% Commerce models
     class Organisation {
         +name: CharField
         +country: CharField
         +tax_id: CharField
     }
-    class OrganisationWallet {
-        +balance_usd_cents: IntegerField
+    class OrganisationWallet
+    class OrganisationWalletTransaction
+    class OrganisationPointAccount
+    class ProductPointAccount
+    class PointTransaction
+    class OrganisationPointGrant
+    class OrganisationPointGrantRequest
+    class ProductPointRequest
+    class Cart
+    class CartLineItem
+    class SalesOrder
+    class SalesOrderLineItem
+    class PointOrder
+    class ContributorWallet
+    class ContributorPointAccount
+    class ContributorWalletTransaction
+    class ContributorPointTransaction
+    class PlatformFeeConfiguration
+
+    %% External models (simplified and styled differently)
+    class Person:::externalModel {
+        +full_name: CharField
     }
-    class OrganisationWalletTransaction {
-        +amount_cents: IntegerField
-        +transaction_type: CharField
-        +payment_method: CharField
-        +transaction_id: CharField
+    class Bounty:::externalModel {
+        +title: CharField
     }
-    class OrganisationPointAccount {
-        +balance: PositiveIntegerField
+    class BountyBid:::externalModel {
+        +amount: DecimalField
     }
-    class ProductPointAccount {
-        +balance: PositiveIntegerField
-    }
-    class PointTransaction {
-        +amount: PositiveIntegerField
-        +transaction_type: CharField
-    }
-    class OrganisationPointGrant {
-        +amount: PositiveIntegerField
-        +rationale: TextField
-    }
-    class OrganisationPointGrantRequest {
-        +amount_points: PositiveIntegerField
-        +rationale: TextField
-        +status: CharField
-    }
-    class ProductPointRequest {
-        +amount_points: PositiveIntegerField
-        +status: CharField
-    }
-    class Cart {
-        +status: CharField
-        +country: CharField
-    }
-    class CartLineItem {
-        +item_type: CharField
-        +quantity: PositiveIntegerField
-        +unit_price_cents: IntegerField
-        +unit_price_points: PositiveIntegerField
-    }
-    class SalesOrder {
-        +status: CharField
-        +total_usd_cents_excluding_fees_and_taxes: PositiveIntegerField
-        +total_fees_usd_cents: PositiveIntegerField
-        +total_taxes_usd_cents: PositiveIntegerField
-        +total_usd_cents_including_fees_and_taxes: PositiveIntegerField
-    }
-    class SalesOrderLineItem {
-        +item_type: CharField
-        +quantity: PositiveIntegerField
-        +unit_price_cents: IntegerField
-    }
-    class PointOrder {
-        +total_points: PositiveIntegerField
-        +status: CharField
-    }
-    class ContributorWallet {
-        +balance_usd_in_cents: IntegerField
-    }
-    class ContributorPointAccount {
-        +balance_points: IntegerField
-    }
-    class ContributorWalletTransaction {
-        +amount_cents: IntegerField
-        +transaction_type: CharField
-        +payment_method: CharField
-        +transaction_id: CharField
-        +status: CharField
-    }
-    class ContributorPointTransaction {
-        +amount_points: IntegerField
-        +transaction_type: CharField
-    }
-    class PlatformFeeConfiguration {
-        +percentage: PositiveIntegerField
-        +applies_from_date: DateTimeField
+    class Product:::externalModel {
+        +name: CharField
     }
 
     %% Relationships within commerce models
@@ -116,17 +70,6 @@ classDiagram
     OrganisationPointGrantRequest "*" -- "1" Person : requested_by
     ProductPointRequest "*" -- "1" Person : requested_by
 
-    %% External models (simplified)
-    class Person {
-        +full_name: CharField
-    }
-    class Bounty {
-        +title: CharField
-    }
-    class BountyBid {
-        +amount: DecimalField
-    }
-    class Product {
-        +name: CharField
-    }
+    %% Styling
+    classDef externalModel fill:#f9f,stroke:#333,stroke-width:2px;
 ```
