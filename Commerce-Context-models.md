@@ -25,17 +25,21 @@ classDiagram
     class ContributorPointTransaction
     class PlatformFeeConfiguration
 
-    %% External models (simplified and styled differently)
+    %% External models (simplified)
     class Person {
+        <<external>>
         +full_name: CharField
     }
     class Bounty {
+        <<external>>
         +title: CharField
     }
     class BountyBid {
+        <<external>>
         +amount: DecimalField
     }
     class Product {
+        <<external>>
         +name: CharField
     }
 
@@ -69,11 +73,4 @@ classDiagram
     OrganisationPointGrant "*" -- "1" Person : granted_by
     OrganisationPointGrantRequest "*" -- "1" Person : requested_by
     ProductPointRequest "*" -- "1" Person : requested_by
-
-    %% Styling
-    classDef externalModel fill:#f9f,stroke:#333,stroke-width:2px
-    class Person externalModel
-    class Bounty externalModel
-    class BountyBid externalModel
-    class Product externalModel
 ```
