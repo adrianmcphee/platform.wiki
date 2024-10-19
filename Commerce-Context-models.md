@@ -74,6 +74,7 @@ classDiagram
         +transaction_type: CharField
         +payment_method: CharField
         +transaction_id: CharField
+        +status: CharField
     }
     class ContributorPointTransaction {
         +amount_points: IntegerField
@@ -82,11 +83,6 @@ classDiagram
     class PlatformFeeConfiguration {
         +percentage: PositiveIntegerField
         +applies_from_date: DateTimeField
-    }
-    class ContributorWithdrawalRequest {
-        +amount_cents: PositiveIntegerField
-        +status: CharField
-        +payment_method: CharField
     }
 
     %% Relationships within commerce models
@@ -116,7 +112,6 @@ classDiagram
     ProductPointRequest "*" -- "1" Product
     ContributorWallet "1" -- "1" Person
     ContributorPointAccount "1" -- "1" Person
-    ContributorWithdrawalRequest "*" -- "1" ContributorWallet
     OrganisationPointGrant "*" -- "1" Person : granted_by
     OrganisationPointGrantRequest "*" -- "1" Person : requested_by
     ProductPointRequest "*" -- "1" Person : requested_by
