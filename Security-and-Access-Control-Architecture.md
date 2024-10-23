@@ -12,7 +12,7 @@ Products have a `visibility` attribute that determines who can view and interact
 | **RESTRICTED**  | The product is visible only to organisation members who also have an explicit `ProductRoleAssignment`.      |
 
 ## ProductRoleAssignment
-`ProductRoleAssignment` defines the roles and permissions a user has over a specific product. The available roles are:
+`ProductRoleAssignment` defines the roles and permissions a person has over a specific product. The available roles are:
 
 | **Role**   | **Description**                                                                                                 | **Permissions**                                                                                                                                               |
 |------------|-----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -21,7 +21,7 @@ Products have a `visibility` attribute that determines who can view and interact
 | **ADMIN**  | Full control over the product, including visibility, roles, and settings.                                        | Full control over product settings, visibility (e.g., switching between `GLOBAL`, `ORG_ONLY`, and `RESTRICTED`), role assignments (including admins), and deletion of the product. |
 
 ## OrganisationPersonRoleAssignment
-`OrganisationPersonRoleAssignment` defines a user's relationship to an organisation and is used to control access to organisation-specific products. The following roles exist:
+`OrganisationPersonRoleAssignment` defines a person's relationship to an organisation and is used to control access to organisation-specific products. The following roles exist:
 
 | **Role**   | **Description**                                                                                                 | **Permissions**                                                                                                                                               |
 |------------|-----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
