@@ -4,6 +4,8 @@
 Major upgrade to the financial and rewards infrastructure, separating monetary and point-based systems for better reliability, scalability, and business flexibility. The system handles financial transactions and point-based rewards as distinct entities with dedicated processing, tracking, and validation, including a sophisticated dual-path point grant system.
 
 ## Account Architecture
+
+```text
 Organisation
 ├── Financial Wallet
 │   ├── Balance (cents)
@@ -28,6 +30,7 @@ Product
     ├── Available points
     ├── Point transactions
     └── Bounty allocations
+```
 
 ## Core Improvements
 
