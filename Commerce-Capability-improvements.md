@@ -1,35 +1,32 @@
 # Financial and Points System Architecture
 
 ## Overview
-Major upgrade to the financial and rewards infrastructure, separating monetary and point-based systems for better reliability, scalability, and business flexibility. The system now handles financial transactions and point-based rewards as distinct entities with dedicated processing, tracking, and validation.
+Major upgrade to the financial and rewards infrastructure, separating monetary and point-based systems for better reliability, scalability, and business flexibility. The system handles financial transactions and point-based rewards as distinct entities with dedicated processing, tracking, and validation, including a sophisticated dual-path point grant system.
 
 ## Account Architecture
-```
 Organisation
 ├── Financial Wallet
 │   ├── Balance (cents)
 │   ├── Transaction history
 │   └── Payment processing
 └── Point Account
-    ├── Point balance
-    └── Point transactions
-
+├── Point balance
+├── Point transactions
+└── Point grants (Free/Paid)
 Contributor
 ├── Financial Wallet
 │   ├── Balance (cents)
 │   ├── Transaction history
 │   └── Withdrawal management
 └── Point Account
-    ├── Reward points
-    └── Point transactions
-
+├── Reward points
+└── Point transactions
 Product
 └── Point Account
-    ├── Available points
-    ├── Point transactions
-    └── Bounty allocations
-```
-
+├── Available points
+├── Point transactions
+└── Bounty allocations
+Copy
 ## Core Improvements
 
 ### Financial System
@@ -47,6 +44,9 @@ Product
 - Independent point transfers
 - Clear reward tracking
 - Point expiry management
+- Dual-path point grants:
+  - Free grants (with required rationale)
+  - Paid grants (purchasable through cart)
 - Bounty point allocation
 - Challenge reward tracking
 
@@ -58,6 +58,7 @@ Product
 - Transaction history tracking
 - Status management
 - Payment processing pipeline
+- Point grant integration with cart/order system
 
 ## Business Benefits
 
@@ -69,6 +70,7 @@ Product
 - Enhanced audit capabilities
 - Better payment management
 - Reduced financial risks
+- Flexible point grant options
 
 ### Reward Management
 - Flexible reward strategies
@@ -78,6 +80,7 @@ Product
 - Clear reward tracking
 - Simple point transfers
 - Better bounty management
+- Structured point grant process
 
 ### Risk and Compliance
 - Separate risk assessment
@@ -87,6 +90,7 @@ Product
 - Independent monitoring
 - Better error isolation
 - Simplified troubleshooting
+- Grant approval controls
 
 ## Technical Value
 
@@ -98,6 +102,7 @@ Product
 - Enhanced reliability
 - Clear integration points
 - Better error handling
+- Unified cart/grant system
 
 ### Development
 - Easier maintenance
@@ -107,6 +112,7 @@ Product
 - Better debugging
 - Reduced coupling
 - Enhanced modularity
+- Structured grant workflows
 
 ### Future-Ready
 - Easy system extension
@@ -116,6 +122,7 @@ Product
 - Better scalability
 - Simple program updates
 - Enhanced adaptability
+- Extensible grant system
 
 ## Impact Summary
-The separation of financial and point systems creates a robust foundation for managing different types of rewards while maintaining system integrity. This architecture supports both current operations and future growth while reducing complexity and risk. Organizations can now manage monetary and point-based rewards independently, leading to better operational efficiency and enhanced user engagement.
+The separation of financial and point systems, combined with the dual-path point gran
