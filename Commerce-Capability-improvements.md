@@ -3,30 +3,31 @@
 ## Overview
 Major upgrade to the financial and rewards infrastructure, separating monetary and point-based systems for better reliability, scalability, and business flexibility. The system handles financial transactions and point-based rewards as distinct entities with dedicated processing, tracking, and validation, including a sophisticated dual-path point grant system.
 
-## Account Architecture
 Organisation
 ├── Financial Wallet
 │   ├── Balance (cents)
 │   ├── Transaction history
 │   └── Payment processing
 └── Point Account
-├── Point balance
-├── Point transactions
-└── Point grants (Free/Paid)
+    ├── Point balance
+    ├── Point transactions
+    └── Point grants (Free/Paid)
+
 Contributor
 ├── Financial Wallet
 │   ├── Balance (cents)
 │   ├── Transaction history
 │   └── Withdrawal management
 └── Point Account
-├── Reward points
-└── Point transactions
+    ├── Reward points
+    └── Point transactions
+
 Product
 └── Point Account
-├── Available points
-├── Point transactions
-└── Bounty allocations
-Copy
+    ├── Available points
+    ├── Point transactions
+    └── Bounty allocations
+
 ## Core Improvements
 
 ### Financial System
