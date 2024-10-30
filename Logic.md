@@ -12,13 +12,15 @@ flowchart TD
     E --> F
     
     G["Platform Progress Requirements"]
-    G --> H1["1. Platform functionality complete"]
-    G --> H2["2. Excellent UX"]
-    G --> H3["3. Marketplace demand proven"]
-    G --> H4["4. Talent supply proven"]
-    G --> H5["5. Enterprise demand proven"]
+
+    %% Instead of child nodes, make each requirement a direct sibling node
+    G --> H1["Requirement 1: Platform functionality complete"]
+    G --> H2["Requirement 2: Excellent UX"]
+    G --> H3["Requirement 3: Marketplace demand proven"]
+    G --> H4["Requirement 4: Talent supply proven"]
+    G --> H5["Requirement 5: Enterprise demand proven"]
     
-    H5 --> I["Enterprise traction likely needs public market proof (1 + 2 + 3 + 4)"]
+    H5 --> I["Note: Enterprise traction likely requires public market proof (1 + 2 + 3 + 4)"]
 
     style C fill:#a2d5f2, stroke:#000
     style D fill:#a2d5f2, stroke:#000
