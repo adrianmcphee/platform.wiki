@@ -12,27 +12,11 @@ flowchart TD
     E --> F
     
     G["Platform Progress Requirements"]
-    G --> H1["1. Complete platform functionality"]
-    H1 --> H1a["Financial systems"]
-    H1 --> H1b["Modularity"]
-    H1 --> H1c["Testing"]
-    
-    G --> H2["2. Achieve excellent UX"]
-    
-    G --> H3["3. Prove marketplace demand"]
-    H3 --> H3a["Demand in USDT and points"]
-    H3 --> H3b["Focus on big tech products & startup scale-ups"]
-    H3 --> H3c["Product-market fit"]
-    
-    G --> H4["4. Prove talent supply"]
-    H4 --> H4a["Cost-efficient acquisition"]
-    H4 --> H4b["Talent works for points before USD"]
-    H4 --> H4c["10% platform fee goal"]
-    
-    G --> H5["5. Prove enterprise demand"]
-    H5 --> H5a["Invoices paid"]
-    H5 --> H5b["Sustained usage across use cases"]
-    H5 --> H5c["Pipeline growth"]
+    G --> H1["1. Complete platform functionality (financial systems, modularity, testing)"]
+    G --> H2["2. Excellent UX"]
+    G --> H3["3. Marketplace demand proof (USDT & points, big tech products, product-market fit)"]
+    G --> H4["4. Talent supply proof (cost-efficient acquisition, points-to-USD transition, 10% fee)"]
+    G --> H5["5. Enterprise demand (paid invoices, sustained usage, pipeline growth)"]
     
     H5 --> I["Enterprise traction likely requires public market proof (1 + 2 + 3 + 4)"]
 
