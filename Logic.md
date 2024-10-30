@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     A["Current State: Enterprise Pilot Ready Platform"]
     A --> B["Raise Ready Criteria Combinations"]
@@ -23,3 +24,4 @@ flowchart TD
     style E fill:#a2d5f2, stroke:#000
     style F fill:#ffcccb, stroke:#000
     style I fill:#ffcccb, stroke:#000
+```
